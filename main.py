@@ -1,18 +1,14 @@
-#!/usr/bin/env python3
-"""Friday 5 PM Hotfix: The Sharpest One-Line Commit entry for make.fun.
-
-Writes the entry line to /output/entry.txt.
-"""
-
 import os
 
-ENTRY = "hotfix: revert 'quick' cache change that gave every customer the same cart (yes, it's Friday 5pm)"
+# Fixed entry text, revised for a sharper punchline.
+
+ENTRY = "fix: stop checkout 500s before Friday night learns where we live"
 
 
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY + "\n")
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
