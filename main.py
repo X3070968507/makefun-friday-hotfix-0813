@@ -6,7 +6,7 @@ Writes the entry line to /output/entry.txt.
 
 import os
 
-ENTRY = "hotfix: revert the 'quick' cache change that gave every customer the same cart (yes, it's Friday 5pm)"
+ENTRY = "hotfix: revert 'quick' cache change that gave every customer the same cart (yes, it's Friday 5pm)"
 
 
 def main() -> None:
